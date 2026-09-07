@@ -36,8 +36,7 @@ Java and Python day-to-day, with Vue for the occasional web frontend, running on
 
 ## 📈 Stats
 
-![wgzhao's GitHub stats](https://github-readme-stats.vercel.app/api?username=wgzhao&show_icons=true&hide_title=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wgzhao&layout=compact&hide_title=true)
+![wgzhao's GitHub stats](https://stats.justsong.cn/api/github?username=wgzhao)
 
 ## 📬 Let's Connect
 
