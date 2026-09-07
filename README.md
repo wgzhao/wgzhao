@@ -32,6 +32,7 @@ Java and Python day-to-day, with Vue for the occasional web frontend, running on
 - [**easybase**](https://github.com/wgzhao/easybase) — developer-friendly Python library for Apache HBase, with time-range scans and Pandas support ![](https://img.shields.io/github/stars/wgzhao/easybase?label=&style=social)
 - [**presto-clickhouse**](https://github.com/wgzhao/presto-clickhouse) — ClickHouse connector for both PrestoSQL and Trino ![](https://img.shields.io/github/stars/wgzhao/presto-clickhouse?label=&style=social)
 - [**trino-event-logger**](https://github.com/wgzhao/trino-event-logger) — Trino query audit plugin that persists every query statement and its metadata ![](https://img.shields.io/github/stars/wgzhao/trino-event-logger?label=&style=social)
+- [**ling-box**](https://github.com/wgzhao/ling-box) — a Go CLI toolbox (玲珑盒) with 20+ everyday dev tools: encoding, QR codes, JSON/YAML conversion, in-terminal PDF, DBF reader, IP geolocation and more ![](https://img.shields.io/github/stars/wgzhao/ling-box?label=&style=social)
 
 ## 📈 Stats
 
