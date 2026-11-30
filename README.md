@@ -1,11 +1,11 @@
 ### Hi there 👋 — I'm Steven Zhao
 
-Independent developer & DevOps engineer focused on **data engineering**. I build and maintain open source tools that move data across RDBMS, NoSQL, and big data systems — most notably [**Addax**](https://github.com/wgzhao/Addax), a widely used ETL tool that started as a fork of Alibaba DataX.
+Independent developer & DevOps engineer focused on **data engineering**. I build and maintain open source tools that move data across RDBMS, NoSQL, and big data systems — most notably [**Addax**](https://github.com/wgzhao/Addax), a widely used ETL tool that started as a fork of Alibaba DataX, and [**hdfs**](https://github.com/wgzhao/hdfs), a native Go client for HDFS.
 
 [![GitHub followers](https://img.shields.io/github/followers/wgzhao?style=social&label=Follow)](https://github.com/wgzhao)
 [![X / Twitter](https://img.shields.io/badge/@01mlsx-000000?style=social&logo=x&logoColor=black&label=X)](https://x.com/01mlsx)
 
-## 🔥 Featured Project
+## 🔥 Featured Projects
 
 **Addax** — a fast, versatile ETL tool connecting 20+ databases and data sources, engineered for reliable bulk data transfer and easy plugin extension.
 
@@ -20,11 +20,22 @@ Independent developer & DevOps engineer focused on **data engineering**. I build
 
 <img src="https://api.star-history.com/svg?repos=wgzhao/Addax&type=Date" width="480" alt="Addax star history"/>
 
+**hdfs** — a native Go client for HDFS. It talks to the NameNode directly over the protobuf RPC API, so you get HDFS access from a single static Go binary — in code or from the shell — with no JVM or Hadoop install.
+
+[![Stars](https://img.shields.io/github/stars/wgzhao/hdfs?style=flat-square&color=orange&label=stars)](https://github.com/wgzhao/hdfs/stargazers)
+[![Forks](https://img.shields.io/github/forks/wgzhao/hdfs?style=flat-square&color=blue&label=forks)](https://github.com/wgzhao/hdfs/forks)
+[![Release](https://img.shields.io/github/v/release/wgzhao/hdfs?style=flat-square&color=green&label=latest)](https://github.com/wgzhao/hdfs/releases)
+[![License](https://img.shields.io/github/license/wgzhao/hdfs?style=flat-square&color=blue)](https://github.com/wgzhao/hdfs/blob/master/LICENSE)
+
+- Idiomatic Go API that mirrors the standard library's `os` package, implementing `os.FileInfo` and `os.PathError`
+- Ships an `hdfs` CLI with familiar Unix verbs: `ls`, `cat`, `get`, `put`, `du`, `df`, `find`, `stat`, `chmod`, `setrep`, and more
+- Originally created by [Colin Marc](https://github.com/colinmarc); the canonical repo now lives here, carrying ~1.4k stars and 360+ forks
+
 ## 🧰 What I Work With
 
-Java and Python day-to-day, with Vue for the occasional web frontend, running on Kubernetes and friends.
+Java, Python, and Go day-to-day, with Vue for the occasional web frontend, running on Kubernetes and friends.
 
-<img src="https://skillicons.dev/icons?i=java,python,vue,js,spring,kubernetes,docker,mysql,postgres,kafka,hbase,linux,git" alt="tech stack icons"/>
+<img src="https://skillicons.dev/icons?i=java,python,go,vue,js,spring,kubernetes,docker,mysql,postgres,kafka,hbase,linux,git" alt="tech stack icons"/>
 
 ## 📦 More Projects
 
