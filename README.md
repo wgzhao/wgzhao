@@ -18,8 +18,6 @@ Independent developer & DevOps engineer focused on **data engineering**. I build
 - Rich RDBMS support (MySQL, PostgreSQL, Oracle, SQL Server, ClickHouse, ...) plus NoSQL and big data sources (HBase, MongoDB, Kafka, HDFS, ...)
 - Optimized for large-scale batch jobs: stable, observable, actively maintained
 
-<img src="https://api.star-history.com/svg?repos=wgzhao/Addax&type=Date" width="480" alt="Addax star history"/>
-
 **hdfs** — a native Go client for HDFS. It talks to the NameNode directly over the protobuf RPC API, so you get HDFS access from a single static Go binary — in code or from the shell — with no JVM or Hadoop install.
 
 [![Stars](https://img.shields.io/github/stars/wgzhao/hdfs?style=flat-square&color=orange&label=stars)](https://github.com/wgzhao/hdfs/stargazers)
