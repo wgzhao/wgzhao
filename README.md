@@ -7,7 +7,7 @@ Independent developer & DevOps engineer focused on **data engineering**. I build
 
 ## 🔥 Featured Projects
 
-**Addax** — a fast, versatile ETL tool connecting 20+ databases and data sources, engineered for reliable bulk data transfer and easy plugin extension.
+**Addax** — a fast, versatile ETL tool connecting 30+ databases and data sources, engineered for reliable bulk data transfer and easy plugin extension.
 
 [![Stars](https://img.shields.io/github/stars/wgzhao/Addax?style=flat-square&color=orange&label=stars)](https://github.com/wgzhao/Addax/stargazers)
 [![Forks](https://img.shields.io/github/forks/wgzhao/Addax?style=flat-square&color=blue&label=forks)](https://github.com/wgzhao/Addax/forks)
@@ -37,11 +37,13 @@ Java, Python, and Go day-to-day, with Vue for the occasional web frontend, runni
 
 ## 📦 More Projects
 
-- [**addax-admin**](https://github.com/wgzhao/addax-admin) — web-based management console for Addax: task scheduling, monitoring, and data management (Vue 3 + Spring Boot) ![](https://img.shields.io/github/stars/wgzhao/addax-admin?label=&style=social)
+- [**addax-admin**](https://github.com/wgzhao/addax-admin) — enterprise T+1 ODS console for Addax: collection definitions, scheduling, backfill, reconciliation, alerting and audit (Vue 3 + Spring Boot) ![](https://img.shields.io/github/stars/wgzhao/addax-admin?label=&style=social)
+- [**hive-go**](https://github.com/wgzhao/hive-go) — pure-Go HiveServer2 client and CLI: query Apache Hive from a single static binary, no JVM, Hadoop client libraries or CGO ![](https://img.shields.io/github/stars/wgzhao/hive-go?label=&style=social)
+- [**mongo-go**](https://github.com/wgzhao/mongo-go) — pure-Go, zero-CGO MongoDB shell: single-binary alternative to Node.js `mongosh`, with a built-in SQL-like query engine ![](https://img.shields.io/github/stars/wgzhao/mongo-go?label=&style=social)
+- [**lingbox**](https://github.com/wgzhao/lingbox) — a Go CLI toolbox (玲珑盒) with 30+ everyday dev tools: encoding, QR codes, JWT/TOTP, JSON/YAML/CSV conversion, DBF reader, IP geolocation and more — installable via Homebrew ![](https://img.shields.io/github/stars/wgzhao/lingbox?label=&style=social)
 - [**easybase**](https://github.com/wgzhao/easybase) — developer-friendly Python library for Apache HBase, with time-range scans and Pandas support ![](https://img.shields.io/github/stars/wgzhao/easybase?label=&style=social)
-- [**presto-clickhouse**](https://github.com/wgzhao/presto-clickhouse) — ClickHouse connector for both PrestoSQL and Trino ![](https://img.shields.io/github/stars/wgzhao/presto-clickhouse?label=&style=social)
 - [**trino-event-logger**](https://github.com/wgzhao/trino-event-logger) — Trino query audit plugin that persists every query statement and its metadata ![](https://img.shields.io/github/stars/wgzhao/trino-event-logger?label=&style=social)
-- [**ling-box**](https://github.com/wgzhao/ling-box) — a Go CLI toolbox (玲珑盒) with 20+ everyday dev tools: encoding, QR codes, JSON/YAML conversion, in-terminal PDF, DBF reader, IP geolocation and more ![](https://img.shields.io/github/stars/wgzhao/ling-box?label=&style=social)
+- [**presto-clickhouse**](https://github.com/wgzhao/presto-clickhouse) — ClickHouse connector for both PrestoSQL and Trino (archived) ![](https://img.shields.io/github/stars/wgzhao/presto-clickhouse?label=&style=social)
 
 ## 📈 Stats
 
