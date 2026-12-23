@@ -41,9 +41,6 @@ Java, Python, and Go day-to-day, with Vue for the occasional web frontend, runni
 - [**hive-go**](https://github.com/wgzhao/hive-go) — pure-Go HiveServer2 client and CLI: query Apache Hive from a single static binary, no JVM, Hadoop client libraries or CGO ![](https://img.shields.io/github/stars/wgzhao/hive-go?label=&style=social)
 - [**mongo-go**](https://github.com/wgzhao/mongo-go) — pure-Go, zero-CGO MongoDB shell: single-binary alternative to Node.js `mongosh`, with a built-in SQL-like query engine ![](https://img.shields.io/github/stars/wgzhao/mongo-go?label=&style=social)
 - [**lingbox**](https://github.com/wgzhao/lingbox) — a Go CLI toolbox (玲珑盒) with 30+ everyday dev tools: encoding, QR codes, JWT/TOTP, JSON/YAML/CSV conversion, DBF reader, IP geolocation and more — installable via Homebrew ![](https://img.shields.io/github/stars/wgzhao/lingbox?label=&style=social)
-- [**easybase**](https://github.com/wgzhao/easybase) — developer-friendly Python library for Apache HBase, with time-range scans and Pandas support ![](https://img.shields.io/github/stars/wgzhao/easybase?label=&style=social)
-- [**trino-event-logger**](https://github.com/wgzhao/trino-event-logger) — Trino query audit plugin that persists every query statement and its metadata ![](https://img.shields.io/github/stars/wgzhao/trino-event-logger?label=&style=social)
-- [**presto-clickhouse**](https://github.com/wgzhao/presto-clickhouse) — ClickHouse connector for both PrestoSQL and Trino (archived) ![](https://img.shields.io/github/stars/wgzhao/presto-clickhouse?label=&style=social)
 
 ## 📈 Stats
 
